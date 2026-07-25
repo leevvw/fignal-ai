@@ -1,0 +1,43 @@
+{
+  "retrieved_at": "2026-07-14T14:24:45+00:00",
+  "case_count": 1008,
+  "image_reference_count": 1100,
+  "unique_image_url_count": 1072,
+  "candidate_counterfeit_case_count": 109,
+  "training_seed_case_count": 49,
+  "training_seed_image_reference_count": 424,
+  "review_queue_count": 874,
+  "by_region": {
+    "Global": 41,
+    "Indonesia": 1,
+    "International": 390,
+    "Japan": 54,
+    "South Korea": 522
+  },
+  "by_label": {
+    "counterfeit": 109,
+    "reference": 25,
+    "uncertain": 874
+  },
+  "by_label_strength": {
+    "author_asserted": 9,
+    "community_catalog_asserted": 51,
+    "community_reference": 25,
+    "official_confirmed": 41,
+    "side_by_side_author_asserted": 8,
+    "unreviewed_community_question": 874
+  },
+  "by_platform": {
+    "Ameblo": 1,
+    "DCInside 넨도로이드 갤러리": 519,
+    "Good Smile Company": 41,
+    "MyFigureCollection": 3,
+    "Naver 지식iN": 2,
+    "Nendonesia": 1,
+    "Reddit r/Nendoroid": 386,
+    "Ruliweb": 1,
+    "WordPress": 1,
+    "note": 2,
+    "ねんどろいどスレ @ Wiki": 51
+  }
+}

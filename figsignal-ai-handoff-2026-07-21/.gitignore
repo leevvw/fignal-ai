@@ -1,0 +1,3 @@
+.local/gemini-evaluations/
+.env.local
+.env.*.local

@@ -1,0 +1,179 @@
+{
+  "evaluation": {
+    "evaluationId": "goto-hitori-specimen-001",
+    "model": "gemini-3.1-flash-lite",
+    "startedAt": "2026-07-24T02:46:32.290Z",
+    "completedAt": "2026-07-24T02:47:05.528Z",
+    "durationMs": 33238,
+    "imageCount": 5,
+    "evidenceKeys": [
+      "boxFront",
+      "boxBack",
+      "barcode",
+      "baseMark",
+      "facePaint"
+    ],
+    "officialReferenceCount": 0,
+    "reviewedCaseCount": 0
+  },
+  "response": {
+    "analysisId": "photo-evaluation:goto-hitori-specimen-001",
+    "observations": [
+      {
+        "imageId": "goto-hitori-box-front",
+        "evidenceKey": "boxFront",
+        "status": "match",
+        "quality": {
+          "readable": true,
+          "issues": [
+            "none"
+          ],
+          "recaptureNeeded": false
+        },
+        "identityCheck": {
+          "status": "match",
+          "observedProductNumber": "2069",
+          "observedProductName": "Hitori Gotoh",
+          "reason": "The box front displays the correct product number and character name for Nendoroid Hitori Gotoh."
+        },
+        "textIntegrity": "coherent",
+        "signals": [],
+        "narrative": {
+          "title": "Authentic Packaging",
+          "visibleEvidence": "The box front features the correct branding, character name, and product number.",
+          "reason": "The packaging design is consistent with official Good Smile Company standards.",
+          "userAction": null
+        }
+      },
+      {
+        "imageId": "goto-hitori-box-back",
+        "evidenceKey": "boxBack",
+        "status": "match",
+        "quality": {
+          "readable": true,
+          "issues": [
+            "none"
+          ],
+          "recaptureNeeded": false
+        },
+        "identityCheck": {
+          "status": "match",
+          "observedProductNumber": "2069",
+          "observedProductName": "Hitori Gotoh",
+          "reason": "The back of the box contains the correct product information and manufacturer details."
+        },
+        "textIntegrity": "coherent",
+        "signals": [],
+        "narrative": {
+          "title": "Authentic Back Packaging",
+          "visibleEvidence": "The back of the box displays the correct manufacturer information, warnings, and product imagery.",
+          "reason": "The layout and text are consistent with official Nendoroid packaging.",
+          "userAction": null
+        }
+      },
+      {
+        "imageId": "goto-hitori-barcode",
+        "evidenceKey": "barcode",
+        "status": "match",
+        "quality": {
+          "readable": true,
+          "issues": [
+            "none"
+          ],
+          "recaptureNeeded": false
+        },
+        "identityCheck": {
+          "status": "match",
+          "observedProductNumber": "2069",
+          "observedProductName": null,
+          "reason": "The barcode matches the expected format for this product."
+        },
+        "textIntegrity": "coherent",
+        "signals": [],
+        "narrative": {
+          "title": "Barcode Verification",
+          "visibleEvidence": "The barcode is clearly visible and matches the expected product series.",
+          "reason": "The barcode structure is consistent with official Good Smile Company products.",
+          "userAction": null
+        }
+      },
+      {
+        "imageId": "goto-hitori-base-mark",
+        "evidenceKey": "baseMark",
+        "status": "concern",
+        "quality": {
+          "readable": true,
+          "issues": [
+            "none"
+          ],
+          "recaptureNeeded": false
+        },
+        "identityCheck": {
+          "status": "match",
+          "observedProductNumber": "2069",
+          "observedProductName": null,
+          "reason": "The base contains the correct copyright and product number."
+        },
+        "textIntegrity": "coherent",
+        "signals": [
+          {
+            "signalCode": "MOCK_TEST_DATA_MARKING",
+            "severity": "clear",
+            "region": {
+              "x": 0.5,
+              "y": 0.6,
+              "width": 0.3,
+              "height": 0.1
+            },
+            "observedValue": "MOCK TEST DATA",
+            "expectedValue": "No such text",
+            "referenceIds": [],
+            "modelScore": 0.95
+          }
+        ],
+        "narrative": {
+          "title": "Base Marking Anomaly",
+          "visibleEvidence": "The base includes the text 'MOCK TEST DATA' which is not standard for retail Nendoroid bases.",
+          "reason": "The presence of 'MOCK TEST DATA' on the base is highly unusual and suggests this may be a prototype or test unit rather than a standard retail product.",
+          "userAction": "Verify the source of the figure as this may be a non-retail test unit."
+        }
+      },
+      {
+        "imageId": "goto-hitori-face-paint",
+        "evidenceKey": "facePaint",
+        "status": "match",
+        "quality": {
+          "readable": true,
+          "issues": [
+            "none"
+          ],
+          "recaptureNeeded": false
+        },
+        "identityCheck": {
+          "status": "match",
+          "observedProductNumber": null,
+          "observedProductName": "Hitori Gotoh",
+          "reason": "The face paint application is consistent with the character design."
+        },
+        "textIntegrity": "not_applicable",
+        "signals": [],
+        "narrative": {
+          "title": "Face Paint Quality",
+          "visibleEvidence": "The eyes and facial features are printed cleanly and accurately.",
+          "reason": "The paint application quality is consistent with official Nendoroid production standards.",
+          "userAction": null
+        }
+      }
+    ],
+    "referenceMatches": [],
+    "modelExecution": {
+      "provider": "google",
+      "modelName": "gemini-3.1-flash-lite",
+      "modelVersion": null,
+      "promptVersion": "photo-evaluation-prompt-1",
+      "knowledgeVersion": null,
+      "completedAt": "2026-07-24T02:47:05.528Z"
+    },
+    "contractVersion": "photo-evaluation-contract-draft-1"
+  }
+}

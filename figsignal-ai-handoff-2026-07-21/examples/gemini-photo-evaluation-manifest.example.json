@@ -1,0 +1,28 @@
+{
+  "evaluationId": "eval-sample-001",
+  "product": {
+    "productId": "nendoroid-803",
+    "nendoroidNumber": "803",
+    "name": "Nendoroid Conan Edogawa",
+    "localizedNames": {
+      "ko": "넨도로이드 에도가와 코난"
+    },
+    "characterName": "Conan Edogawa",
+    "seriesName": "Detective Conan",
+    "manufacturer": "Good Smile Company",
+    "edition": null,
+    "release": null,
+    "janCode": null,
+    "expectedAccessories": []
+  },
+  "images": [
+    {
+      "imageId": "eval-box-front",
+      "evidenceKey": "boxFront",
+      "mimeType": "image/jpeg",
+      "filePath": "/absolute/path/to/rights-cleared-box-front.jpg"
+    }
+  ],
+  "officialProductReferences": [],
+  "reviewedCases": []
+}

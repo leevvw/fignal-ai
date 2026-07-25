@@ -1,0 +1,52 @@
+{
+  "evaluationId": "goto-hitori-specimen-001",
+  "product": {
+    "productId": "1",
+    "nendoroidNumber": "2069",
+    "name": "Nendoroid Hitori Gotoh",
+    "localizedNames": {
+      "ko": "넨도로이드 고토 히토리"
+    },
+    "characterName": "고토 히토리",
+    "seriesName": null,
+    "manufacturer": "Good Smile Company",
+    "edition": null,
+    "release": null,
+    "janCode": null,
+    "expectedAccessories": []
+  },
+  "images": [
+    {
+      "imageId": "goto-hitori-box-front",
+      "evidenceKey": "boxFront",
+      "mimeType": "image/jpeg",
+      "filePath": "/Users/juhyeon/Documents/2026/figure/figsignal-evaluation/authentic-001/boxFront.jpeg"
+    },
+    {
+      "imageId": "goto-hitori-box-back",
+      "evidenceKey": "boxBack",
+      "mimeType": "image/jpeg",
+      "filePath": "/Users/juhyeon/Documents/2026/figure/figsignal-evaluation/authentic-001/boxBack.jpeg"
+    },
+    {
+      "imageId": "goto-hitori-barcode",
+      "evidenceKey": "barcode",
+      "mimeType": "image/jpeg",
+      "filePath": "/Users/juhyeon/Documents/2026/figure/figsignal-evaluation/authentic-001/barcode.jpeg"
+    },
+    {
+      "imageId": "goto-hitori-base-mark",
+      "evidenceKey": "baseMark",
+      "mimeType": "image/jpeg",
+      "filePath": "/Users/juhyeon/Documents/2026/figure/figsignal-evaluation/authentic-001/baseMark.jpeg"
+    },
+    {
+      "imageId": "goto-hitori-face-paint",
+      "evidenceKey": "facePaint",
+      "mimeType": "image/jpeg",
+      "filePath": "/Users/juhyeon/Documents/2026/figure/figsignal-evaluation/authentic-001/facePaint.jpeg"
+    }
+  ],
+  "officialProductReferences": [],
+  "reviewedCases": []
+}

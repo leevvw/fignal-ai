@@ -1,0 +1,6 @@
+observation_id,product_scope,product_no,feature_area,expected_official,counterfeit_observed,application,evidence_level,source_url,reviewed_at
+GSC-TEXT-001,Racing Miku Tony Haregi Ver.,not_applicable,package_copyright,정품 비교 사진의 포장 전면 하단에 저작권 표기가 있음,비교 가품 포장에서 저작권 표기가 확인되지 않음,해당 공식 비교 예시에만 직접 적용,official_confirmed,https://support.goodsmile.com/hc/ko/articles/14951135720345,2026-07-17
+GSC-TEXT-002,Nendoroid Hatsune Miku 10th Anniversary Ver.,831,base_copyright,정품 비교 사진의 받침대 측면에 저작권 문자열이 있음,비교 가품 받침대에 저작권 문자열이 없음,해당 제품과 비교 실물에 직접 적용,official_confirmed,https://support.goodsmile.com/hc/ko/articles/14951135720345,2026-07-17
+GSC-TEXT-003,Nendoroid Hatsune Miku 10th Anniversary Ver.,831,package_logo,정품 비교 사진의 전면에 제조사와 브랜드 로고가 있음,비교 가품 전면에서 해당 로고가 확인되지 않음,해당 제품과 비교 포장에 직접 적용,official_confirmed,https://support.goodsmile.com/hc/ko/articles/14951135720345,2026-07-17
+GSC-TEXT-004,Racing Miku Tony Haregi Ver.,not_applicable,japanese_character_set,정품 비교 사진은 일본어 문구에 일본어 한자 형태를 사용,비교 가품 문구 일부에 간체자 형태가 섞임,글자 모양 불일치 사례로 사용하고 자동 한자 판정 금지,official_confirmed,https://support.goodsmile.com/hc/ko/articles/14951135720345,2026-07-17
+GSC-TEXT-005,Good Smile package example,unknown,japanese_orthography,フィギュア,フイギユア,작은 가나와 일반 가나의 글자 단위 불일치 사례,official_confirmed,https://support.goodsmile.com/hc/ko/articles/14951135720345,2026-07-17
